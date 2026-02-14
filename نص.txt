@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message to Amelia</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; }
+        h1 { color: #ff5733; }
+        p { font-size: 18px; }
+        .message { border: 1px solid #ddd; padding: 20px; border-radius: 10px; margin-bottom: 20px; }
+        footer { margin-top: 40px; font-size: 14px; color: #666; }
+    </style>
+</head>
+<body>
+    <h1>Hi Amelia</h1>
+    <div class="message">
+        <p>You're more than just someone I love.... You're my calm in the chaos, my smile on the hardest days and the reason I believe in real love.</p>
+        <p>The way you care, the way you see me, the way you love me—it’s magic. No one else could ever take your place in my heart...</p>
+        <p>I'll never stop choosing you today, tomorrow, and always.</p>
+        <p>And I want you to be so happy. And more than that, I want you to feel peace of mind. I want you to know how much you are loved.</p>
+        <p>I want to take away all of your worries. I want you to have and experience all the good things you deserve in this life.</p>
+        <p>- I love you.</p>
+    </div>
+    <footer>
+        <p>Updated on: 2026-02-14 10:25:05 UTC</p>
+    </footer>
+</body>
+</html>
